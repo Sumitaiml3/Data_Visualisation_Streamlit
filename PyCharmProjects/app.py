@@ -1,18 +1,20 @@
 
+import streamlit as st
+import pandas as pd
+from pathlib import Path
 
-# Python
-__pycache__/
-*.py[cod]
+st.title("Student Data Analysis Dashboard")
 
-# Virtual environments
-.venv/
-venv/
+# Locate the dataset
+BASE_DIR = Path(__file__).resolve().parent
+DATA_PATH = BASE_DIR / "data" / "dim_student.csv"
 
-# PyCharm
-.idea/
+# Load dataset
+df = pd.read_csv(DATA_PATH)
 
-# macOS
-.DS_Store
+st.subheader("Student Dataset")
+st.dataframe(df)
 
-# Jupyter
-.ipynb_checkpoints/
+# Display basic information
+st.write("Total Records:", len(df))
+st.write("Total Columns:", len(df.columns))
