@@ -1,13 +1,18 @@
 
-import streamlit as st
-import pandas as pd
 
-st.title("Student Data Analysis Dashboard")
+# Python
+__pycache__/
+*.py[cod]
 
-df = pd.read_csv("./data/dim_student.csv")
+# Virtual environments
+.venv/
+venv/
 
-st.subheader("Student Dataset")
-st.dataframe(df)
+# PyCharm
+.idea/
 
-st.write("Total Records:", len(df))
-st.write("Total Columns:", len(df.columns))
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
